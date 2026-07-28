@@ -18,9 +18,9 @@
     "LoadPriority": 69420,
     "LoadRequiredState": 2,
     "LoadSync": true,
-    "DownloadLinkInstall": "https://github.com/Noevain/ChibiChaos/releases/download/0.0.1/ChibiChaos.zip",
-    "DownloadLinkTesting": "https://github.com/Noevain/ChibiChaos/releases/download/0.0.1/ChibiChaos.zip",
-    "DownloadLinkUpdate": "https://github.com/Noevain/ChibiChaos/releases/download/0.0.1/ChibiChaos.zip",
+    "DownloadLinkInstall": "https://github.com/Noevain/ChibiChaos/releases/download/0.0.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Noevain/ChibiChaos/releases/download/0.0.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Noevain/ChibiChaos/releases/download/0.0.0.1/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/xivdev/Penumbra/master/images/icon.png"
   }
 ]

@@ -1,0 +1,26 @@
+[
+  {
+    "Author": "Noevain",
+    "Name": "ChibiChaos",
+    "Punchline": "Make Chaos in DMU small",
+    "Description": "Have fun",
+    "InternalName": "ChibiChaos",
+    "AssemblyVersion": "0.0.0.1",
+    "TestingAssemblyVersion": "1.0.0.0",
+    "RepoUrl": "https://github.com/Noevain/ChibiChaos",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "LoadPriority": 69420,
+    "LoadRequiredState": 2,
+    "LoadSync": true,
+    "DownloadLinkInstall": "https://github.com/Noevain/ChibiChaos/releases/download/0.0.1/ChibiChaos.zip",
+    "DownloadLinkTesting": "https://github.com/Noevain/ChibiChaos/releases/download/0.0.1/ChibiChaos.zip",
+    "DownloadLinkUpdate": "https://github.com/Noevain/ChibiChaos/releases/download/0.0.1/ChibiChaos.zip",
+    "IconUrl": "https://raw.githubusercontent.com/xivdev/Penumbra/master/images/icon.png"
+  }
+]
